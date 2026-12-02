@@ -1,0 +1,8 @@
+out/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.tmp_*.py
+tmp_*.py
+profile.md

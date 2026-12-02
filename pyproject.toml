@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfy-mcp"
+version = "1.1.0"
+description = "MCP server that drives a ComfyUI instance over its HTTP API: templates, conversion, runs, results"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+comfy-mcp = "comfy_mcp.server:main"
+
+[tool.setuptools]
+packages = ["comfy_mcp"]
