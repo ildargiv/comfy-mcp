@@ -92,6 +92,7 @@ that class.
 `comfy_profile` returns the whole capability snapshot and can write it to disk:
 
 ```powershell
+$env:COMFY_URL = "http://127.0.0.1:8188"
 python tools\mcp_call.py comfy_profile "path=$env:USERPROFILE\.config\opencode\skills\comfyui\profile.md"
 ```
 
